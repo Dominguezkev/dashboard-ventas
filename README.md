@@ -7,7 +7,10 @@ descargar las ventas. Si no se sube nada, usa datos de ejemplo inventados.
 Hecho con **Python**, **pandas** (lectura y resumen de tablas), **Streamlit**
 (la página web) y **openpyxl** (leer archivos `.xlsx`).
 
-**Demo online:** pendiente de publicar en Streamlit Community Cloud.
+**Demo online:** https://dominguezkev-dashboard-ventas-app-idimyt.streamlit.app/
+
+La demo pública usa datos de ejemplo inventados y puede tardar unos segundos en
+cargar si estuvo inactiva.
 
 ## Qué muestra
 
