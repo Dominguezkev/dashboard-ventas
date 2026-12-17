@@ -37,7 +37,7 @@ Requiere Python 3.11 o superior (probado con Python 3.14, pandas 3.1.2,
 Streamlit 1.68.0 y openpyxl 3.1.5).
 
 ```bash
-git clone <url-del-repo> dashboard-ventas
+git clone https://github.com/Dominguezkev/dashboard-ventas.git
 cd dashboard-ventas
 
 # Entorno virtual solo para este proyecto
