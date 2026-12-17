@@ -49,6 +49,9 @@ except ColumnasFaltantesError as error:
 limpio, descartadas = limpiar_datos(df)
 st.caption(f"Filas descartadas: {descartadas}")
 
+# Los filtros se reinician al subir otro archivo (o al volver al ejemplo).
+id_origen = getattr(archivo, "file_id", None) or "ejemplo"
+
 with st.sidebar:
     st.header("Filtros")
     if limpio.empty:
@@ -63,7 +66,7 @@ with st.sidebar:
             min_value=fecha_min,
             max_value=fecha_max,
             format="DD/MM/YYYY",
-            key="fecha_desde",
+            key=f"fecha_desde_{id_origen}",
         )
         hasta = st.date_input(
             "Hasta",
@@ -71,7 +74,7 @@ with st.sidebar:
             min_value=fecha_min,
             max_value=fecha_max,
             format="DD/MM/YYYY",
-            key="fecha_hasta",
+            key=f"fecha_hasta_{id_origen}",
         )
         if desde > hasta:
             st.error("La fecha «Desde» no puede ser posterior a «Hasta».")
@@ -83,7 +86,7 @@ with st.sidebar:
             options=productos,
             default=productos,
             placeholder="Elegí uno o más productos",
-            key="productos",
+            key=f"productos_{id_origen}",
         )
         filtrado = filtrar_datos(limpio, desde=desde, hasta=hasta, productos=elegidos)
         st.divider()

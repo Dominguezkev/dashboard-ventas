@@ -107,7 +107,8 @@ Todo lo que se ve en pantalla (indicadores, gráficos y descarga) corresponde a
 las ventas filtradas. El botón **"Descargar datos filtrados"** genera un `.xlsx`
 en memoria con las columnas `Fecha`, `Producto` y `Monto` (más las columnas extra
 que tuviera el archivo original). Si no hay ventas para los filtros elegidos, el
-botón queda deshabilitado.
+botón queda deshabilitado. Al subir otro archivo, los filtros vuelven a su valor
+inicial (todo el rango de fechas y todos los productos).
 
 ## Tests
 
